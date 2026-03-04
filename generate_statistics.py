@@ -1,5 +1,5 @@
 """
-NN-Predict - Statistical Representation for Performance Evaluation
+EduPerformance - Statistical Representation for Performance Evaluation
 Generates visualizations and metrics for model assessment.
 """
 import os

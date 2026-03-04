@@ -1,5 +1,5 @@
 """
-NN-Predict - Student Performance Prediction
+EduPerformance - Student Performance Prediction
 Training and Evaluation Script
 """
 import os

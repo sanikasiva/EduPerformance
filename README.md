@@ -1,7 +1,7 @@
 # EduPerformance
 Student Performance Prediction with Neural Networks (Regression)
 
-This project develops a deep learning regression model that predicts a student’s performance index based on multiple factors such as hours studied, previous scores, extracurricular activities, sleep hours, and sample question papers practiced.
+EduPerformance is a deep learning project that predicts student academic performance (Performance Index) based on five input features such as hours studied, previous scores, extracurricular activities, sleep hours, and sample question papers practiced. The system uses a feedforward neural network implemented with Keras/TensorFlow to perform regression. The model achieves an **R² of ~0.99**, indicating excellent predictive accuracy.
 
 ## Features
 
@@ -12,13 +12,24 @@ This project develops a deep learning regression model that predicts a student�
 
 ## Repository structure (high level)
 
-- `App/app.py` – Streamlit app for interactive predictions.
-- `run_training.py` – Script to train, evaluate, and save the neural network.
-- `generate_statistics.py` – Generates statistical performance visualizations.
-- `Data/Student_Performance.csv` – Dataset (10,000 samples).
-- `Model/model.ipynb` – Original exploration & training notebook.
-- `Model/` – Saved model (`model.keras`), scaler (`scaler.joblib`), and plots.
-- `PROJECT_OVERVIEW.md` – Detailed project overview and documentation.
+EduPerformance/
+├── App/
+│   └── app.py              # Streamlit web interface for predictions
+├── Data/
+│   └── Student_Performance.csv   # Dataset (10,000 samples)
+├── Model/
+│   ├── model.ipynb         # Original Jupyter notebook (training & exploration)
+│   ├── model.keras         # Saved trained neural network
+│   ├── scaler.joblib       # StandardScaler for feature normalization
+│   ├── training_history.png    # Loss/MAE curves over epochs
+│   └── actual_vs_predicted.png # Scatter plot: actual vs predicted
+├── run_training.py         # Standalone training & evaluation script
+├── requirements.txt        # Python dependencies
+├── README.md               # This document
+├── generate_statistics.py  # Statistical representation & evaluation
+└── statistics_report.png   # Performance evaluation visualizations
+```
+
 
 ## Dataset
 
@@ -47,8 +58,6 @@ Install via `requirements.txt`:
 - matplotlib, seaborn  
 - streamlit  
 - joblib  
-
-
 
 
 
