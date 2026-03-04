@@ -9,7 +9,7 @@ EduPerformance is a deep learning project that predicts student academic perform
 - **Input features**: hours studied, previous scores, extracurricular activities, sleep hours, sample question papers practiced.
 - **Interactive web UI** built with Streamlit for easy experimentation.
 - **Evaluation and statistics** scripts and plots for performance analysis.
-
+```
 ## Repository structure (high level)
 
 EduPerformance/
@@ -28,7 +28,7 @@ EduPerformance/
 ├── README.md               # This document
 ├── generate_statistics.py  # Statistical representation & evaluation
 └── statistics_report.png   # Performance evaluation visualizations
-```
+
 
 
 ## Dataset
