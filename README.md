@@ -1,7 +1,7 @@
-# NN-Predict
+# EduPerformance
 Student Performance Prediction with Neural Networks (Regression)
 
-The Student Performance Prediction project develops a deep learning regression model that predicts a student’s performance index based on multiple factors such as hours studied, previous scores, extracurricular activities, sleep hours, and sample question papers practiced.
+This project develops a deep learning regression model that predicts a student’s performance index based on multiple factors such as hours studied, previous scores, extracurricular activities, sleep hours, and sample question papers practiced.
 
 ## Features
 
@@ -27,6 +27,8 @@ The Student Performance Prediction project develops a deep learning regression m
 - **Target**: `Performance Index` (continuous 0–100).
 - **Encoding used**: `Extracurricular Activities` → `Yes = 0`, `No = 1`.
 
+Dataset: https://www.kaggle.com/datasets/zzziadwaleed/student-performance
+
 ## Saved artifacts (after training)
 
 - `Model/model.keras` – Trained Keras model.
@@ -47,7 +49,7 @@ Install via `requirements.txt`:
 - joblib  
 
 
-Dataset: https://www.kaggle.com/datasets/zzziadwaleed/student-performance
+
 
 
 ## How to run
